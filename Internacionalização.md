@@ -154,7 +154,7 @@ en:
     html: <b>title!</b>
 ```
 
-### Traduções HTML Seguras
+### Traduções para Modelos Active Record
 
 [DOC Guia Rails](https://guiarails.com.br/i18n.html#translations-for-active-record-models)
 
