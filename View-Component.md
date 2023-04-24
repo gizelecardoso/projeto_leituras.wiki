@@ -76,7 +76,7 @@ end
 
 ### Teste
 
-> Utilizando o render_inline para renderizar o componente para o teste
+> Utilizando o render_inline para renderizar o componente para o teste. Capybara
 
 ```
 render_inline(ExampleComponent.new(title: "my title")) { "Hello, World!" }
