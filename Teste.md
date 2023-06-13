@@ -65,3 +65,26 @@ para rodar o teste:
 bin/rails test test/models/article_test.rb:6
 ```
 - sendo 6 a linha do teste que você quer rodar
+
+### Tipos de asserções:
+https://guiarails.com.br/testing.html#assercoes-disponiveis
+
+https://guiarails.com.br/testing.html#assercoes-especificas-do-rails
+
+## Banco de Dados de Teste
+> O banco de dados de cada ambiente é configurado em config/database.yml
+
+O banco de dados precisa estar atualizado quando rodar os teste, a classe `test helper` checa se existe alguma migração pendente e vai tentar carregar o schema no banco de teste.
+
+Comando para atualiza o banco de teste:
+```
+bin/rails db:test:prepare
+```
+
+## Fixtures
+> OBS: não vou aprofundar muito aqui, mas fica o link
+[4.2 O Essencial sobre Fixtures](https://guiarails.com.br/testing.html#o-essencial-sobre-fixtures)
+
+## Teste de Modelos
+Existe um generator no Rails para teste de modelo
+```
