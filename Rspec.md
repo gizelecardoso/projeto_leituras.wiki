@@ -1,7 +1,7 @@
 [teste](https://medium.com/@anchietajunior/iniciando-com-testes-utilizando-rspec-no-rails-27135af8671d)
 
 ## O que é RSPEC
-É uma biblioteca (gem) que facilita a pratica de teste em aplicações Ruby on Rails, oferencendo uma sintaxe de fácil compreensão e uma gigante quantidade de opções para escrever e executar testes.
+> É uma biblioteca (gem) que facilita a pratica de teste em aplicações Ruby on Rails, oferencendo uma sintaxe de fácil compreensão e uma gigante quantidade de opções para escrever e executar testes.
 
 para criar um projeto sem utilizar o framework padrão de teste do Rails que é o Minitest é utilizar a flag -T
 ```
