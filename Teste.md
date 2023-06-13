@@ -1,6 +1,7 @@
 ## Introdução
 
 > O Rails cria um diretório de `test` assim que damos o `new` para uma nova aplicação
+https://guiarails.com.br/testing.html
 
 A estrutura desse diretório tem as seguintes pastas
 
