@@ -86,5 +86,20 @@ bin/rails db:test:prepare
 [4.2 O Essencial sobre Fixtures](https://guiarails.com.br/testing.html#o-essencial-sobre-fixtures)
 
 ## Teste de Modelos
-Existe um generator no Rails para teste de modelo
+> Existe um generator no Rails para teste de modelo
 ```
+bin/rails generate test_unit:model article title:string body:text
+```
+
+## Teste de Sistema
+> Teste de Sistema usam o Capybara por debaixo dos panos
+> Também existe um generator para ele
+
+```
+bin/rails generate system_test users
+```
+Por padrão, testes de sistema utilizam o driver Selenium, executando o navegador Chrome, em uma tela de tamanho 1400x1400
+[6.1 Mudando as Configurações Padrão](https://guiarails.com.br/testing.html#mudando-as-configuracoes-padrao)
+
+
+
