@@ -12,12 +12,10 @@
 * **test** - Commits do tipo test são utilizados quando são realizadas alterações em testes, seja criando, alterando ou excluindo testes unitários. (Não inclui alterações em código)
 
 * **build** - Commits do tipo build são utilizados quando são realizadas modificações em arquivos de build e dependências.
+(estava usando config, mas irei alterar)
 
 * **style** - Commits do tipo style indicam que houveram alterações referentes a formatações de código, semicolons, trailing spaces, lint... (Não inclui alterações em código).
 
 * **refactor** - Commits do tipo refactor referem-se a mudanças devido a refatorações que não alterem sua funcionalidade, como por exemplo, uma alteração no formato como é processada determinada parte da tela, mas que manteve a mesma funcionalidade, ou melhorias de performance devido a um code review.
 
 * **ci** - Commits do tipo ci indicam mudanças relacionadas a integração contínua (continuous integration).
-
-Adicionando algumas
-* **config** - Commits do tipo config são utilizados quando são realizadas adição de configurações na aplicação, como por exemplo adição de gem no arquivo Gemfile.
