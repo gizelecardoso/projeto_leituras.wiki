@@ -1,4 +1,5 @@
 ## Referência da Documentação:
+
 [Padrões de commit](https://github.com/iuricode/padroes-de-commits)
 
 ## Tipos e Descrição:
@@ -21,7 +22,8 @@
 * **ci** - Commits do tipo ci indicam mudanças relacionadas a integração contínua (continuous integration).
 
 
-Podemos utilizar emojis:
+## Emojis
+
 <table>
   <thead>
     <tr>
